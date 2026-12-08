@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.13.0
+
+- Enabled [future_sync_value](https://dart.dev/tools/linter-rules/future_sync_value):
+_For synchronous values, `Future.syncValue` is more performant._
+
+- Enabled [unnecessary_this_alias](https://dart.dev/tools/linter-rules/unnecessary_this_alias):
+_Use 'this' directly instead of assigning it to a local variable._
+
+Linter rules up to date as of **08.12.2026**
+
+Dart SDK: **3.14.2**
+
 ## 1.12.0
 
 - Disabled [avoid_private_typedef_functions](https://dart.dev/tools/linter-rules/avoid_private_typedef_functions):

@@ -132,7 +132,7 @@ linter:
     - avoid_function_literals_in_foreach_calls
 
     ### Experimental
-    # Avoid using 'FutureOr' as the type of a result.
+    # Avoid using 'FutureOr<void>' as the type of a result.
     # https://dart.dev/tools/linter-rules/avoid_futureor_void
     - avoid_futureor_void
 
@@ -220,7 +220,7 @@ linter:
     # https://dart.dev/tools/linter-rules/avoid_slow_async_io
     - avoid_slow_async_io
 
-    # Avoid .toString() in production code since results may be minified.
+    # Avoid <Type>.toString() in production code since results may be minified.
     # https://dart.dev/tools/linter-rules/avoid_type_to_string
     - avoid_type_to_string
 
@@ -370,7 +370,7 @@ linter:
     # https://dart.dev/tools/linter-rules/eol_at_end_of_file
     - eol_at_end_of_file
 
-    # Define case clauses for all constants in enum-like classes.
+    # Define case clauses for all constants in enum-like types.
     # https://dart.dev/tools/linter-rules/exhaustive_cases
     - exhaustive_cases
 
@@ -382,10 +382,9 @@ linter:
     # https://dart.dev/tools/linter-rules/flutter_style_todos
     - flutter_style_todos
 
-    ### Currently not supported
     # For synchronous values, Future.syncValue is more performant.
     # https://dart.dev/tools/linter-rules/future_sync_value
-    #- future_sync_value
+    - future_sync_value
 
     # Always override hashCode if overriding ==.
     # https://dart.dev/tools/linter-rules/hash_and_equals
@@ -468,7 +467,6 @@ linter:
     # https://dart.dev/tools/linter-rules/matching_super_parameters
     - matching_super_parameters
 
-    ### Experimental
     # Design widgets should be imported from Material or Cupertino packages.
     # https://dart.dev/tools/linter-rules/migrate_design_widgets
     - migrate_design_widgets
@@ -982,11 +980,10 @@ linter:
     # https://dart.dev/tools/linter-rules/unnecessary_this
     - unnecessary_this
 
-    ### Currently not supported
     ### Experimental
     # Use 'this' directly instead of assigning it to a local variable.
     # https://dart.dev/tools/linter-rules/unnecessary_this_alias
-    #- unnecessary_this_alias
+    - unnecessary_this_alias
 
     # Unnecessary toList() in spreads.
     # https://dart.dev/tools/linter-rules/unnecessary_to_list_in_spreads
@@ -1126,6 +1123,6 @@ linter:
     # https://dart.dev/tools/linter-rules/void_checks
     - void_checks
 
-    ### Disabled rules: 47
-    ### Enabled rules: 217 (82.2% of total)
+    ### Disabled rules: 45
+    ### Enabled rules: 219 (83.0% of total)
     ### Total rules: 264
